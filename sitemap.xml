@@ -4,15 +4,27 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://tirthesh-jain-portfolio.vercel.app/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://tirthesh-jain-portfolio.vercel.app/blog/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://tirthesh-jain-portfolio.vercel.app/blog/2026-12-24-whatsapp-marketing-paid-ads-the-india-growth-hack-playbook/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tirthesh-jain-portfolio.vercel.app/blog/2026-12-24-real-estate-lead-gen-the-2026-performance-framework/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://tirthesh-jain-portfolio.vercel.app/blog/2026-12-23-technical-seo-audit-2026-core-web-vitals-checklist/</loc>
